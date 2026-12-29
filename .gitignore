@@ -1,0 +1,9 @@
+Source/*.obj
+Source/*.exe
+Source/*.res
+Source/*.pdb
+installer/panel.bmp
+dist/*
+!dist/ORTHO-Beta-Setup-x64.exe
+!dist/ORTHO-Beta-Windows-x64.zip
+!dist/SHA256SUMS.txt

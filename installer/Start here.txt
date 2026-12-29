@@ -1,0 +1,19 @@
+ORTHO BETA   /   WINDOWS x64
+
+Extract the ZIP to a folder on the other PC.
+
+INSTALL
+Open ORTHO-Beta-Setup-x64.exe. Select the shortcuts you want, then choose Install.
+The wizard works offline and installs for your Windows account.
+Close any running copy of ORTHO before upgrading.
+
+PORTABLE
+You can also open ORTHO.exe inside the Portable folder without installing.
+Keep this folder on your computer if you use the portable version.
+
+FIRST PHOTO
+Drop a photo onto the window. Pick a profile at the top right.
+Use Ctrl+S to export and choose a new filename. Keep your originals.
+
+This beta is unsigned. Windows may display an unknown publisher warning.
+Project and source code at https://github.com/iamthearchitekt/ortho
